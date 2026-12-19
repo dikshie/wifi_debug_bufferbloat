@@ -12,7 +12,8 @@ Modular, low-payload diagnostic scripts designed to generate timestamped, verifi
 - `05_h2_vs_h3_probe.sh` — Runs bounded 10 MB IPv4 HTTP/2 vs HTTP/3 downloads with strict 20s timeouts -> `raw/05_h2_vs_h3.csv`.
 - `06_macos_stall_correlation.py` — Correlates macOS `symptomsd` TCP out-of-order (`rxooo`) / `problem ratio` / stall events against the nearest `airportd` Wi-Fi L2 LQM sample (±6s).
 - `07_build_report.py` — Builds `summary.json`, admin-ready `EVIDENCE_REPORT.md`, optional PNG charts (if `matplotlib` is installed), and `SHA256SUMS.txt`.
-- `run_all_evidence.sh` — Orchestrates all probes into `evidences/<YYYYMMDD_HHMMSS>/` and updates `evidences/latest`.
+- `08_sysdiagnose.sh` — Optional root/`sudo` wrapper that captures a full macOS `sysdiagnose` archive into `sysdiagnose/` (gitignored due to size/privacy) and writes its size + SHA-256 manifest to `raw/08_sysdiagnose_manifest.txt`.
+- `run_all_evidence.sh` — Orchestrates all probes into `evidences/<YYYYMMDD_HHMMSS>/` and updates `evidences/latest` (pass `--with-sysdiagnose` to include `08_sysdiagnose.sh`).
 
 ## Latest Evidence Bundle
 
@@ -22,10 +23,18 @@ Modular, low-payload diagnostic scripts designed to generate timestamped, verifi
 
 ## Usage
 
-Run the full evidence bundle:
+Run the full evidence bundle (fast, ~75s):
 
 ```bash
 ./office_wifi/run_all_evidence.sh
+```
+
+Include a full macOS `sysdiagnose` archive (prompts for `sudo`, takes 1–3 minutes, saves into `sysdiagnose/`):
+
+```bash
+./office_wifi/run_all_evidence.sh --with-sysdiagnose
+# or attach sysdiagnose to an existing run folder:
+./office_wifi/08_sysdiagnose.sh office_wifi/evidences/latest
 ```
 
 Or run any single atomic probe into a custom folder:
