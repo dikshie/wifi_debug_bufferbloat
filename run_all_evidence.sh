@@ -41,6 +41,7 @@ run_step "03_multihop_loss"          "$PYTHON_BIN" "${SCRIPT_DIR}/03_multihop_lo
 run_step "04_bufferbloat_nq"         "${SCRIPT_DIR}/04_bufferbloat_nq.sh" "$OUT_DIR"
 run_step "05_h2_vs_h3_probe"         "${SCRIPT_DIR}/05_h2_vs_h3_probe.sh" "$OUT_DIR"
 run_step "06_macos_stall_correlation" "$PYTHON_BIN" "${SCRIPT_DIR}/06_macos_stall_correlation.py" "$OUT_DIR"
+run_step "09_netepochs_nw_sysconfig" "$PYTHON_BIN" "${SCRIPT_DIR}/09_netepochs_nw_sysconfig.py" "$OUT_DIR"
 
 if [ "$WITH_SYSDIAGNOSE" -eq 1 ]; then
   run_step "08_sysdiagnose"          "${SCRIPT_DIR}/08_sysdiagnose.sh" "$OUT_DIR"

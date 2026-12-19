@@ -13,6 +13,7 @@ Modular, low-payload diagnostic scripts designed to generate timestamped, verifi
 - `06_macos_stall_correlation.py` — Correlates macOS `symptomsd` TCP out-of-order (`rxooo`) / `problem ratio` / stall events against the nearest `airportd` Wi-Fi L2 LQM sample (±6s).
 - `07_build_report.py` — Builds `summary.json`, admin-ready `EVIDENCE_REPORT.md`, optional PNG charts (if `matplotlib` is installed), and `SHA256SUMS.txt`.
 - `08_sysdiagnose.sh` — Optional root/`sudo` wrapper that captures a full macOS `sysdiagnose` archive into `sysdiagnose/` (gitignored due to size/privacy) and writes its size + SHA-256 manifest to `raw/08_sysdiagnose_manifest.txt`.
+- `09_netepochs_nw_sysconfig.py` — Summarizes `com.apple.symptomsd:netepochs`, `com.apple.network:connection` (event counts + stall/failure/viability anomalies), and `com.apple.SystemConfiguration` logs into compact `raw/09_netepochs_nw_sysconfig.json`.
 - `run_all_evidence.sh` — Orchestrates all probes into `evidences/<YYYYMMDD_HHMMSS>/` and updates `evidences/latest` (pass `--with-sysdiagnose` to include `08_sysdiagnose.sh`).
 
 ## Latest Evidence Bundle

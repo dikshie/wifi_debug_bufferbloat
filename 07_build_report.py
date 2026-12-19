@@ -100,6 +100,7 @@ def render_markdown(summary: dict, out_dir: Path) -> str:
     nq_p, nq_s = summary["nq_parallel"], summary["nq_sequential"]
     h23 = summary["h2_vs_h3"]
     st = summary["stall_correlation"]
+    nns = summary.get("netepochs_nw_sysconfig")
     charts = set(summary.get("charts") or [])
 
     lines = [
@@ -182,7 +183,29 @@ def render_markdown(summary: dict, out_dir: Path) -> str:
     else:
         lines.append("_No macOS stall correlation data captured._")
 
-    lines += ["", "## 5. Raw Evidence Files (`raw/`)", ""]
+    lines += ["", "## 5. `netepochs`, `com.apple.network:connection` & `SystemConfiguration`", ""]
+    if nns:
+        ne = nns.get("netepochs") or {}
+        nw = nns.get("network_connection") or {}
+        sc = nns.get("system_configuration") or {}
+        lines.append(
+            f"- **Window (`{nns.get('window')}`):** `netepochs` lines=`{ne.get('total_lines', 0)}` "
+            f"(LQM transitions=`{len(ne.get('realtime_lqm_changes', []))}`), "
+            f"`com.apple.network:connection` lines=`{nw.get('total_lines', 0)}` "
+            f"(transports=`{nw.get('transport_mentions', {})}`, notable=`{nw.get('notable_event_counts', {})}`), "
+            f"`SystemConfiguration` lines=`{sc.get('total_lines', 0)}`."
+        )
+        if nw.get("top_events"):
+            top_ev = ", ".join(f"`{k}`={v}" for k, v in list(nw["top_events"].items())[:8])
+            lines.append(f"- **Top `com.apple.network:connection` events:** {top_ev}")
+        for item in (ne.get("loaded_lqm_filters") or [])[-3:]:
+            lines.append(f"- **netepochs filter:** `{item}`")
+        for item in (nw.get("notable_samples") or [])[-5:]:
+            lines.append(f"- **network anomaly:** `{item}`")
+    else:
+        lines.append("_No netepochs / network:connection / SystemConfiguration summary captured._")
+
+    lines += ["", "## 6. Raw Evidence Files (`raw/`)", ""]
     raw_dir = out_dir / "raw"
     if raw_dir.is_dir():
         for p in sorted(raw_dir.iterdir()):
@@ -350,6 +373,7 @@ def main() -> int:
         "nq_sequential": parse_nq(read_json(raw_dir / "04_nq_sequential.json")),
         "h2_vs_h3": parse_h2_h3(raw_dir / "05_h2_vs_h3.csv"),
         "stall_correlation": read_json(raw_dir / "06_stall_correlation.json"),
+        "netepochs_nw_sysconfig": read_json(raw_dir / "09_netepochs_nw_sysconfig.json"),
     }
     summary["charts"] = maybe_plot_charts(summary, out_dir)
 
