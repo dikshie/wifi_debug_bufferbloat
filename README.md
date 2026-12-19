@@ -1,0 +1,43 @@
+# Office Wi-Fi & WAN Evidence Collection Suite
+
+Modular, low-payload diagnostic scripts designed to generate timestamped, verifiable evidence bundles in `evidences/<YYYYMMDD_HHMMSS>/` for the Wi-Fi / UniFi network administrator.
+
+## Scripts
+
+- `config.sh` — Shared configuration (auto-detects active/local Python venv, `curl`, gateway, and active GoogleVideo host).
+- `01_wifi_baseline.sh` — Captures local Wi-Fi radio quality (`en0` RSSI/SNR/PHY/channel), interface counters, DNS, proxy/VPN status, and IPv4-only reachability.
+- `02_mtu_mape_proof.sh` — Proves WAN Path MTU (`1420` vs `1421` DF reply from gateway), OCN MAP-E (`ipxg`) PTR, hop topology (`traceroute -n`), and DNS latency.
+- `03_multihop_loss.py` — Runs synchronized multi-hop ICMP pings (Hop 1 Wi-Fi gateway vs Hop 2+ ISP vs GoogleVideo vs Cloudflare) under idle and light 10 MB HTTP/3 load -> `raw/03_multihop_loss.{json,csv}`.
+- `04_bufferbloat_nq.sh` — Captures Apple `networkQuality` parallel (`-v -c`) and sequential (`-s -v -c`) bufferbloat JSON.
+- `05_h2_vs_h3_probe.sh` — Runs bounded 10 MB IPv4 HTTP/2 vs HTTP/3 downloads with strict 20s timeouts -> `raw/05_h2_vs_h3.csv`.
+- `06_macos_stall_correlation.py` — Correlates macOS `symptomsd` TCP out-of-order (`rxooo`) / `problem ratio` / stall events against the nearest `airportd` Wi-Fi L2 LQM sample (±6s).
+- `07_build_report.py` — Builds `summary.json`, admin-ready `EVIDENCE_REPORT.md`, optional PNG charts (if `matplotlib` is installed), and `SHA256SUMS.txt`.
+- `run_all_evidence.sh` — Orchestrates all probes into `evidences/<YYYYMMDD_HHMMSS>/` and updates `evidences/latest`.
+
+## Latest Evidence Bundle
+
+- Report: [evidences/20261219_100842/EVIDENCE_REPORT.md](evidences/20261219_100842/EVIDENCE_REPORT.md)
+- Summary JSON: [evidences/20261219_100842/summary.json](evidences/20261219_100842/summary.json)
+- Checksums: [evidences/20261219_100842/SHA256SUMS.txt](evidences/20261219_100842/SHA256SUMS.txt)
+
+## Usage
+
+Run the full evidence bundle:
+
+```bash
+./office_wifi/run_all_evidence.sh
+```
+
+Or run any single atomic probe into a custom folder:
+
+```bash
+./office_wifi/01_wifi_baseline.sh office_wifi/evidences/test_run
+python3 ./office_wifi/03_multihop_loss.py office_wifi/evidences/test_run --count 50
+python3 ./office_wifi/07_build_report.py office_wifi/evidences/test_run
+```
+
+Verify bundle integrity before sharing:
+
+```bash
+(cd office_wifi/evidences/latest && shasum -a 256 -c SHA256SUMS.txt)
+```

@@ -1,0 +1,791 @@
+{
+  "generated_utc": "2026-12-19T01:15:48.802660+00:00",
+  "out_dir": "/Users/dikshie/VIRTUAL/office_wifi/evidences/20261219_100842",
+  "wifi_baseline": {
+    "timestamp_local": "2026-12-19 10:08:42 +0900",
+    "macos": "27.3 (26C62)",
+    "gateway": "192.168.130.1",
+    "client_ipv4": "192.168.130.27",
+    "phy_mode": "802.11ax",
+    "channel": "40 (5GHz, 80MHz)",
+    "signal_noise": "-47 dBm / -89 dBm",
+    "tx_rate": "1200",
+    "ipv6_state": "No IPv6"
+  },
+  "mtu_mape": {
+    "ggc_host": "rr5---sn-ajogu5-5v.googlevideo.com",
+    "ggc_v4": "142.251.80.229",
+    "public_ip": "153.134.219.38",
+    "public_ptr": "p12459038-ipxg45201marunouchi.tokyo.ocn.ne.jp.",
+    "enforced_mtu": 1420,
+    "mtu_1420_pass": true
+  },
+  "multihop": {
+    "timestamp_utc": "2026-12-19T01:08:56.700547+00:00",
+    "targets": [
+      {
+        "hop": "hop1_gw_wifi",
+        "ip": "192.168.130.1"
+      },
+      {
+        "hop": "hop2_isp",
+        "ip": "153.153.227.240"
+      },
+      {
+        "hop": "hop5_isp_core",
+        "ip": "122.28.104.53"
+      },
+      {
+        "hop": "ggc_youtube",
+        "ip": "142.251.80.229"
+      },
+      {
+        "hop": "cloudflare",
+        "ip": "1.1.1.1"
+      }
+    ],
+    "phases": {
+      "idle": {
+        "started_utc": "2026-12-19T01:08:56.700658+00:00",
+        "count": 100,
+        "interval_s": 0.2,
+        "download": null,
+        "hops": [
+          {
+            "hop": "hop1_gw_wifi",
+            "ip": "192.168.130.1",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 1.88,
+            "p50_ms": 2.85,
+            "p95_ms": 3.59,
+            "p99_ms": 4.1,
+            "max_ms": 4.1
+          },
+          {
+            "hop": "hop2_isp",
+            "ip": "153.153.227.240",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 3.57,
+            "p50_ms": 4.73,
+            "p95_ms": 5.48,
+            "p99_ms": 7.7,
+            "max_ms": 7.7
+          },
+          {
+            "hop": "hop5_isp_core",
+            "ip": "122.28.104.53",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 5.03,
+            "p50_ms": 6.21,
+            "p95_ms": 7.22,
+            "p99_ms": 10.3,
+            "max_ms": 10.3
+          },
+          {
+            "hop": "ggc_youtube",
+            "ip": "142.251.80.229",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 5.21,
+            "p50_ms": 6.5,
+            "p95_ms": 7.29,
+            "p99_ms": 10.01,
+            "max_ms": 10.01
+          },
+          {
+            "hop": "cloudflare",
+            "ip": "1.1.1.1",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 5.99,
+            "p50_ms": 7.08,
+            "p95_ms": 8.15,
+            "p99_ms": 10.4,
+            "max_ms": 10.4
+          }
+        ]
+      },
+      "loaded": {
+        "started_utc": "2026-12-19T01:09:16.962365+00:00",
+        "count": 100,
+        "interval_s": 0.2,
+        "download": {
+          "proto": "h3",
+          "size_mb_requested": 10,
+          "exit_code": 0,
+          "http_code": "206",
+          "bytes_rx": 10485760,
+          "speed_mbps": 175.93,
+          "time_s": 0.477,
+          "ttfb_s": 0.081,
+          "stderr": ""
+        },
+        "hops": [
+          {
+            "hop": "hop1_gw_wifi",
+            "ip": "192.168.130.1",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 1.78,
+            "p50_ms": 2.75,
+            "p95_ms": 3.73,
+            "p99_ms": 5.82,
+            "max_ms": 5.82
+          },
+          {
+            "hop": "hop2_isp",
+            "ip": "153.153.227.240",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 3.63,
+            "p50_ms": 4.72,
+            "p95_ms": 5.84,
+            "p99_ms": 12.89,
+            "max_ms": 12.89
+          },
+          {
+            "hop": "hop5_isp_core",
+            "ip": "122.28.104.53",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 4.97,
+            "p50_ms": 6.22,
+            "p95_ms": 7.49,
+            "p99_ms": 13.19,
+            "max_ms": 13.19
+          },
+          {
+            "hop": "ggc_youtube",
+            "ip": "142.251.80.229",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 5.14,
+            "p50_ms": 6.41,
+            "p95_ms": 7.15,
+            "p99_ms": 12.85,
+            "max_ms": 12.85
+          },
+          {
+            "hop": "cloudflare",
+            "ip": "1.1.1.1",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 5.83,
+            "p50_ms": 6.94,
+            "p95_ms": 7.75,
+            "p99_ms": 12.55,
+            "max_ms": 12.55
+          }
+        ]
+      }
+    }
+  },
+  "nq_parallel": {
+    "dl_mbps": 69.7,
+    "ul_mbps": 219.67,
+    "base_rtt_ms": 15.37,
+    "rpm": 71.5,
+    "rpm_ms": 839.2,
+    "dl_rpm": null,
+    "dl_rpm_ms": null,
+    "ul_rpm": null,
+    "ul_rpm_ms": null,
+    "endpoint": "jptyo5-edge-fx-019.aaplimg.com"
+  },
+  "nq_sequential": {
+    "dl_mbps": 265.74,
+    "ul_mbps": 279.12,
+    "base_rtt_ms": 18.31,
+    "rpm": null,
+    "rpm_ms": null,
+    "dl_rpm": 1485.0,
+    "dl_rpm_ms": 40.4,
+    "ul_rpm": 133.1,
+    "ul_rpm_ms": 450.9,
+    "endpoint": "jptyo5-edge-fx-019.aaplimg.com"
+  },
+  "h2_vs_h3": [
+    {
+      "target": "google_dl",
+      "proto": "h2",
+      "run": "1",
+      "http_code": "206",
+      "speed_mbps": 114.82,
+      "ttfb_ms": 280.6,
+      "total_s": 0.73
+    },
+    {
+      "target": "google_dl",
+      "proto": "h3",
+      "run": "1",
+      "http_code": "206",
+      "speed_mbps": 182.37,
+      "ttfb_ms": 72.7,
+      "total_s": 0.46
+    },
+    {
+      "target": "cloudflare",
+      "proto": "h2",
+      "run": "1",
+      "http_code": "200",
+      "speed_mbps": 192.38,
+      "ttfb_ms": 76.2,
+      "total_s": 0.44
+    },
+    {
+      "target": "google_dl",
+      "proto": "h2",
+      "run": "2",
+      "http_code": "206",
+      "speed_mbps": 191.16,
+      "ttfb_ms": 79.0,
+      "total_s": 0.44
+    },
+    {
+      "target": "google_dl",
+      "proto": "h3",
+      "run": "2",
+      "http_code": "206",
+      "speed_mbps": 183.24,
+      "ttfb_ms": 77.7,
+      "total_s": 0.46
+    },
+    {
+      "target": "cloudflare",
+      "proto": "h2",
+      "run": "2",
+      "http_code": "200",
+      "speed_mbps": 216.92,
+      "ttfb_ms": 88.5,
+      "total_s": 0.39
+    }
+  ],
+  "stall_correlation": {
+    "timestamp_utc": "2026-12-19T01:10:35.853188+00:00",
+    "window": "30m",
+    "wifi_lqm_summary": {
+      "samples": 187,
+      "total_tx_fail": 0,
+      "median_rssi_dbm": -39,
+      "max_tx_mbps": 1201.0
+    },
+    "tcp_summary": {
+      "samples": 197,
+      "anomalous_samples": 62,
+      "max_rx_ooo_pct": 62.75,
+      "max_problem_ratio": 0.01,
+      "data_stall_events": 0
+    },
+    "data_stalls": [],
+    "correlated_tcp_anomalies": [
+      {
+        "ts_str": "2026-12-19 10:05:08",
+        "rx_bytes": 336838,
+        "rx_ooo_bytes": 1831,
+        "rx_ooo_pct": 0.54,
+        "retx": 1368,
+        "unacked": 1,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:05:08",
+          "rssi_dbm": -39,
+          "noise_dbm": -89,
+          "snr": 34,
+          "cca_pct": 7.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 380,
+          "beacon_recv": 48,
+          "beacon_sched": 49,
+          "delta_s": 0.22
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:05:13",
+        "rx_bytes": 266371,
+        "rx_ooo_bytes": 1831,
+        "rx_ooo_pct": 0.69,
+        "retx": 1368,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:05:13",
+          "rssi_dbm": -39,
+          "noise_dbm": -89,
+          "snr": 35,
+          "cca_pct": 5.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 136,
+          "beacon_recv": 49,
+          "beacon_sched": 49,
+          "delta_s": 0.37
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:08:18",
+        "rx_bytes": 107301703,
+        "rx_ooo_bytes": 5809896,
+        "rx_ooo_pct": 5.41,
+        "retx": 0,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:08:19",
+          "rssi_dbm": -43,
+          "noise_dbm": -89,
+          "snr": 35,
+          "cca_pct": 60.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 5103,
+          "beacon_recv": 55,
+          "beacon_sched": 56,
+          "delta_s": 0.9
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:09:38",
+        "rx_bytes": 7834065,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 6840,
+        "unacked": 8,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:09:39",
+          "rssi_dbm": -40,
+          "noise_dbm": -89,
+          "snr": 35,
+          "cca_pct": 24.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 13544,
+          "beacon_recv": 49,
+          "beacon_sched": 49,
+          "delta_s": 1.11
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:09:43",
+        "rx_bytes": 61891285,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 50616,
+        "unacked": 30,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:09:44",
+          "rssi_dbm": -40,
+          "noise_dbm": -89,
+          "snr": 34,
+          "cca_pct": 53.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 59607,
+          "beacon_recv": 47,
+          "beacon_sched": 48,
+          "delta_s": 1.12
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:09:48",
+        "rx_bytes": 100931241,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 72698,
+        "unacked": 43,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:09:49",
+          "rssi_dbm": -39,
+          "noise_dbm": -91,
+          "snr": 35,
+          "cca_pct": 48.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 58988,
+          "beacon_recv": 48,
+          "beacon_sched": 49,
+          "delta_s": 1.13
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:09:53",
+        "rx_bytes": 130338732,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 94586,
+        "unacked": 43,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:09:54",
+          "rssi_dbm": -39,
+          "noise_dbm": -91,
+          "snr": 34,
+          "cca_pct": 52.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 56431,
+          "beacon_recv": 45,
+          "beacon_sched": 49,
+          "delta_s": 1.15
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:09:58",
+        "rx_bytes": 189203751,
+        "rx_ooo_bytes": 23655913,
+        "rx_ooo_pct": 12.5,
+        "retx": 1672576,
+        "unacked": 46,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:09:59",
+          "rssi_dbm": -40,
+          "noise_dbm": -91,
+          "snr": 34,
+          "cca_pct": 56.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 43421,
+          "beacon_recv": 45,
+          "beacon_sched": 49,
+          "delta_s": 1.18
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:03",
+        "rx_bytes": 117692368,
+        "rx_ooo_bytes": 73855166,
+        "rx_ooo_pct": 62.75,
+        "retx": 3035,
+        "unacked": 6,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:04",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 35,
+          "cca_pct": 63.0,
+          "tx_mbps": 286.8,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 8999,
+          "beacon_recv": 46,
+          "beacon_sched": 49,
+          "delta_s": 1.17
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:08",
+        "rx_bytes": 786908,
+        "rx_ooo_bytes": 27008,
+        "rx_ooo_pct": 3.43,
+        "retx": 33847,
+        "unacked": 11,
+        "problem_ratio": 0.01,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:09",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 34,
+          "cca_pct": 42.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 46662,
+          "beacon_recv": 45,
+          "beacon_sched": 49,
+          "delta_s": 1.18
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:10",
+        "rx_bytes": 224129,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 9576,
+        "unacked": 22,
+        "problem_ratio": 0.01,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:09",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 34,
+          "cca_pct": 42.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 46662,
+          "beacon_recv": 45,
+          "beacon_sched": 49,
+          "delta_s": 0.83
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:12",
+        "rx_bytes": 396573,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 14278,
+        "unacked": 25,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:14",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 34,
+          "cca_pct": 41.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 60580,
+          "beacon_recv": 48,
+          "beacon_sched": 50,
+          "delta_s": 2.09
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:14",
+        "rx_bytes": 566968,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 18382,
+        "unacked": 25,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:14",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 34,
+          "cca_pct": 41.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 60580,
+          "beacon_recv": 48,
+          "beacon_sched": 50,
+          "delta_s": 0.1
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:16",
+        "rx_bytes": 787933,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 22486,
+        "unacked": 38,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:14",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 34,
+          "cca_pct": 41.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 60580,
+          "beacon_recv": 48,
+          "beacon_sched": 50,
+          "delta_s": 1.84
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:18",
+        "rx_bytes": 903998,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 26590,
+        "unacked": 37,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:19",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 35,
+          "cca_pct": 44.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 65646,
+          "beacon_recv": 43,
+          "beacon_sched": 49,
+          "delta_s": 1.13
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:20",
+        "rx_bytes": 1021826,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 27958,
+        "unacked": 36,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:19",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 35,
+          "cca_pct": 44.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 65646,
+          "beacon_recv": 43,
+          "beacon_sched": 49,
+          "delta_s": 0.88
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:22",
+        "rx_bytes": 1141012,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 29326,
+        "unacked": 36,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:24",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 34,
+          "cca_pct": 44.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 66941,
+          "beacon_recv": 47,
+          "beacon_sched": 49,
+          "delta_s": 2.17
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:24",
+        "rx_bytes": 1295187,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 32062,
+        "unacked": 40,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:24",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 34,
+          "cca_pct": 44.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 66941,
+          "beacon_recv": 47,
+          "beacon_sched": 49,
+          "delta_s": 0.13
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:26",
+        "rx_bytes": 1377291,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 36166,
+        "unacked": 39,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:24",
+          "rssi_dbm": -40,
+          "noise_dbm": -90,
+          "snr": 34,
+          "cca_pct": 44.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 66941,
+          "beacon_recv": 47,
+          "beacon_sched": 49,
+          "delta_s": 1.84
+        }
+      },
+      {
+        "ts_str": "2026-12-19 10:10:28",
+        "rx_bytes": 1466401,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 36166,
+        "unacked": 37,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 10:10:29",
+          "rssi_dbm": -39,
+          "noise_dbm": -90,
+          "snr": 35,
+          "cca_pct": 44.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 58351,
+          "beacon_recv": 46,
+          "beacon_sched": 49,
+          "delta_s": 1.16
+        }
+      }
+    ]
+  },
+  "charts": [
+    "charts/multihop_rtt_loss.png",
+    "charts/bufferbloat_rpm.png",
+    "charts/tcp_ooo_vs_wifi.png"
+  ]
+}
