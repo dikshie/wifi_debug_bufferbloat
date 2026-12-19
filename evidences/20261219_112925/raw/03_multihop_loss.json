@@ -1,0 +1,203 @@
+{
+  "timestamp_utc": "2026-12-19T02:29:40.499376+00:00",
+  "targets": [
+    {
+      "hop": "hop1_gw_wifi",
+      "ip": "192.168.130.1"
+    },
+    {
+      "hop": "hop2_isp",
+      "ip": "153.153.227.240"
+    },
+    {
+      "hop": "hop5_isp_core",
+      "ip": "118.23.168.145"
+    },
+    {
+      "hop": "ggc_youtube",
+      "ip": "142.251.80.229"
+    },
+    {
+      "hop": "cloudflare",
+      "ip": "1.1.1.1"
+    }
+  ],
+  "phases": {
+    "idle": {
+      "started_utc": "2026-12-19T02:29:40.499516+00:00",
+      "count": 100,
+      "interval_s": 0.2,
+      "download": null,
+      "hops": [
+        {
+          "hop": "hop1_gw_wifi",
+          "ip": "192.168.130.1",
+          "tx": 100,
+          "rx": 100,
+          "loss_pct": 0.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 0,
+          "min_ms": 1.42,
+          "p50_ms": 2.65,
+          "p95_ms": 7.58,
+          "p99_ms": 9.1,
+          "max_ms": 9.1
+        },
+        {
+          "hop": "hop2_isp",
+          "ip": "153.153.227.240",
+          "tx": 100,
+          "rx": 99,
+          "loss_pct": 1.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 1,
+          "min_ms": 3.71,
+          "p50_ms": 4.69,
+          "p95_ms": 18.95,
+          "p99_ms": 29.28,
+          "max_ms": 29.28
+        },
+        {
+          "hop": "hop5_isp_core",
+          "ip": "118.23.168.145",
+          "tx": 100,
+          "rx": 100,
+          "loss_pct": 0.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 0,
+          "min_ms": 4.91,
+          "p50_ms": 6.16,
+          "p95_ms": 12.55,
+          "p99_ms": 14.76,
+          "max_ms": 14.76
+        },
+        {
+          "hop": "ggc_youtube",
+          "ip": "142.251.80.229",
+          "tx": 100,
+          "rx": 100,
+          "loss_pct": 0.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 0,
+          "min_ms": 5.29,
+          "p50_ms": 6.54,
+          "p95_ms": 12.15,
+          "p99_ms": 16.69,
+          "max_ms": 16.69
+        },
+        {
+          "hop": "cloudflare",
+          "ip": "1.1.1.1",
+          "tx": 100,
+          "rx": 99,
+          "loss_pct": 1.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 1,
+          "min_ms": 5.59,
+          "p50_ms": 7.02,
+          "p95_ms": 13.44,
+          "p99_ms": 16.26,
+          "max_ms": 16.26
+        }
+      ]
+    },
+    "loaded": {
+      "started_utc": "2026-12-19T02:30:01.817645+00:00",
+      "count": 100,
+      "interval_s": 0.2,
+      "download": {
+        "proto": "h3",
+        "size_mb_requested": 10,
+        "exit_code": 0,
+        "http_code": "206",
+        "bytes_rx": 10485760,
+        "speed_mbps": 124.33,
+        "time_s": 0.675,
+        "ttfb_s": 0.092,
+        "stderr": ""
+      },
+      "hops": [
+        {
+          "hop": "hop1_gw_wifi",
+          "ip": "192.168.130.1",
+          "tx": 100,
+          "rx": 100,
+          "loss_pct": 0.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 0,
+          "min_ms": 1.48,
+          "p50_ms": 2.66,
+          "p95_ms": 7.64,
+          "p99_ms": 11.67,
+          "max_ms": 11.67
+        },
+        {
+          "hop": "hop2_isp",
+          "ip": "153.153.227.240",
+          "tx": 100,
+          "rx": 100,
+          "loss_pct": 0.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 0,
+          "min_ms": 3.58,
+          "p50_ms": 4.87,
+          "p95_ms": 23.17,
+          "p99_ms": 26.83,
+          "max_ms": 26.83
+        },
+        {
+          "hop": "hop5_isp_core",
+          "ip": "118.23.168.145",
+          "tx": 100,
+          "rx": 100,
+          "loss_pct": 0.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 0,
+          "min_ms": 5.14,
+          "p50_ms": 6.3,
+          "p95_ms": 13.96,
+          "p99_ms": 17.34,
+          "max_ms": 17.34
+        },
+        {
+          "hop": "ggc_youtube",
+          "ip": "142.251.80.229",
+          "tx": 100,
+          "rx": 100,
+          "loss_pct": 0.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 0,
+          "min_ms": 5.2,
+          "p50_ms": 6.65,
+          "p95_ms": 13.63,
+          "p99_ms": 16.28,
+          "max_ms": 16.28
+        },
+        {
+          "hop": "cloudflare",
+          "ip": "1.1.1.1",
+          "tx": 100,
+          "rx": 100,
+          "loss_pct": 0.0,
+          "ooo": 0,
+          "dups": 0,
+          "max_consec_loss": 0,
+          "min_ms": 5.8,
+          "p50_ms": 7.02,
+          "p95_ms": 13.18,
+          "p99_ms": 17.59,
+          "max_ms": 17.59
+        }
+      ]
+    }
+  }
+}
