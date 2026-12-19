@@ -19,6 +19,7 @@ Modular, low-payload diagnostic scripts designed to generate timestamped, verifi
 ## Latest Evidence Bundle
 
 - **Conclusion:** [CONCLUSION.md](CONCLUSION.md)
+- **Run 4 (2026-12-19 11:54 JST, + sysdiagnose):** [evidences/20261219_115451/EVIDENCE_REPORT.md](evidences/20261219_115451/EVIDENCE_REPORT.md) | [summary.json](evidences/20261219_115451/summary.json) | [SHA256SUMS.txt](evidences/20261219_115451/SHA256SUMS.txt)
 - **Run 3 (2026-12-19 11:29 JST):** [evidences/20261219_112925/EVIDENCE_REPORT.md](evidences/20261219_112925/EVIDENCE_REPORT.md) | [summary.json](evidences/20261219_112925/summary.json) | [SHA256SUMS.txt](evidences/20261219_112925/SHA256SUMS.txt)
 - **Run 2 (2026-12-19 10:25 JST):** [evidences/20261219_102527/EVIDENCE_REPORT.md](evidences/20261219_102527/EVIDENCE_REPORT.md) | [summary.json](evidences/20261219_102527/summary.json) | [SHA256SUMS.txt](evidences/20261219_102527/SHA256SUMS.txt)
 - **Run 1 (2026-12-19 10:08 JST):** [evidences/20261219_100842/EVIDENCE_REPORT.md](evidences/20261219_100842/EVIDENCE_REPORT.md) | [summary.json](evidences/20261219_100842/summary.json) | [SHA256SUMS.txt](evidences/20261219_100842/SHA256SUMS.txt)

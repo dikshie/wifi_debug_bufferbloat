@@ -1,0 +1,137 @@
+TIMESTAMP_ISO=2026-12-19T02:54:56Z
+GATEWAY=192.168.130.1
+GGC_HOST=rr5---sn-ajogu5-5v.googlevideo.com
+GGC_V4=142.251.80.229
+=== GOOGLEVIDEO CDN MAPPING (TOP 3 LINES ONLY) ===
+153.134.219.38 => nrt12s32 (153.134.208.0/20)
+
+Debug Info:
+PUBLIC_IP=153.134.219.38
+PUBLIC_PTR=p12459038-ipxg45201marunouchi.tokyo.ocn.ne.jp. 
+=== IPV4 PATH MTU DF PROBE (1.1.1.1) ===
+--- payload=1472 (IP=1500) ---
+PING 1.1.1.1 (1.1.1.1): 1472 data bytes
+556 bytes from unifi.localdomain (192.168.130.1): frag needed and DF set (MTU 1420)
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  00 dc05 0000   0 0000  40  01 f05b 192.168.130.27  1.1.1.1 
+
+Request timeout for icmp_seq 0
+556 bytes from unifi.localdomain (192.168.130.1): frag needed and DF set (MTU 1420)
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  00 dc05 0000   0 0000  40  01 f05b 192.168.130.27  1.1.1.1 
+
+Request timeout for icmp_seq 1
+556 bytes from unifi.localdomain (192.168.130.1): frag needed and DF set (MTU 1420)
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  00 dc05 0000   0 0000  40  01 f05b 192.168.130.27  1.1.1.1 
+
+
+--- 1.1.1.1 ping statistics ---
+3 packets transmitted, 0 packets received, 100.0% packet loss
+--- payload=1393 (IP=1421) ---
+PING 1.1.1.1 (1.1.1.1): 1393 data bytes
+556 bytes from unifi.localdomain (192.168.130.1): frag needed and DF set (MTU 1420)
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  00 8d05 0000   0 0000  40  01 f0aa 192.168.130.27  1.1.1.1 
+
+Request timeout for icmp_seq 0
+556 bytes from unifi.localdomain (192.168.130.1): frag needed and DF set (MTU 1420)
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  00 8d05 0000   0 0000  40  01 f0aa 192.168.130.27  1.1.1.1 
+
+Request timeout for icmp_seq 1
+556 bytes from unifi.localdomain (192.168.130.1): frag needed and DF set (MTU 1420)
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  00 8d05 0000   0 0000  40  01 f0aa 192.168.130.27  1.1.1.1 
+
+
+--- 1.1.1.1 ping statistics ---
+3 packets transmitted, 0 packets received, 100.0% packet loss
+--- payload=1392 (IP=1420) ---
+PING 1.1.1.1 (1.1.1.1): 1392 data bytes
+1400 bytes from 1.1.1.1: icmp_seq=0 ttl=54 time=7.727 ms
+1400 bytes from 1.1.1.1: icmp_seq=1 ttl=54 time=7.518 ms
+1400 bytes from 1.1.1.1: icmp_seq=2 ttl=54 time=7.579 ms
+
+--- 1.1.1.1 ping statistics ---
+3 packets transmitted, 3 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 7.518/7.608/7.727/0.088 ms
+--- payload=1372 (IP=1400) ---
+PING 1.1.1.1 (1.1.1.1): 1372 data bytes
+1380 bytes from 1.1.1.1: icmp_seq=0 ttl=54 time=7.282 ms
+1380 bytes from 1.1.1.1: icmp_seq=1 ttl=54 time=7.807 ms
+1380 bytes from 1.1.1.1: icmp_seq=2 ttl=54 time=6.735 ms
+
+--- 1.1.1.1 ping statistics ---
+3 packets transmitted, 3 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 6.735/7.275/7.807/0.438 ms
+=== IPV4 PATH MTU DF PROBE (GGC 142.251.80.229) ===
+--- payload=1393 (IP=1421) ---
+PING 142.251.80.229 (142.251.80.229): 1393 data bytes
+556 bytes from unifi.localdomain (192.168.130.1): frag needed and DF set (MTU 1420)
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  00 8d05 0000   0 0000  40  01 12cc 192.168.130.27  142.251.80.229 
+
+Request timeout for icmp_seq 0
+556 bytes from unifi.localdomain (192.168.130.1): frag needed and DF set (MTU 1420)
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  00 8d05 0000   0 0000  40  01 12cc 192.168.130.27  142.251.80.229 
+
+Request timeout for icmp_seq 1
+556 bytes from unifi.localdomain (192.168.130.1): frag needed and DF set (MTU 1420)
+Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst
+ 4  5  00 8d05 0000   0 0000  40  01 12cc 192.168.130.27  142.251.80.229 
+
+
+--- 142.251.80.229 ping statistics ---
+3 packets transmitted, 0 packets received, 100.0% packet loss
+--- payload=1392 (IP=1420) ---
+PING 142.251.80.229 (142.251.80.229): 1392 data bytes
+1400 bytes from 142.251.80.229: icmp_seq=0 ttl=115 time=7.569 ms
+1400 bytes from 142.251.80.229: icmp_seq=1 ttl=115 time=6.936 ms
+1400 bytes from 142.251.80.229: icmp_seq=2 ttl=115 time=6.471 ms
+
+--- 142.251.80.229 ping statistics ---
+3 packets transmitted, 3 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 6.471/6.992/7.569/0.450 ms
+=== DNS LATENCY (GATEWAY vs 1.1.1.1) ===
+  youtube.com: gw=8 ms cf=10 ms
+  rr5---sn-ajogu5-5v.googlevideo.com: gw=2 ms cf=8 ms
+  www.google.com: gw=3 ms cf=9 ms
+  cloudflare.com: gw=10 ms cf=9 ms
+=== TRACEROUTE TO 1.1.1.1 (IPv4) ===
+traceroute to 1.1.1.1 (1.1.1.1), 12 hops max, 40 byte packets
+ 1  192.168.130.1  2.915 ms
+ 2  153.153.227.240  4.772 ms
+ 3  153.153.227.125  6.136 ms
+ 4  153.146.171.73  22.171 ms
+ 5  118.23.168.141  11.636 ms
+ 6  61.213.146.93  11.883 ms
+ 7  *
+ 8  129.250.7.14  13.105 ms
+ 9  128.241.9.77  10.618 ms
+10  103.22.201.21  7.663 ms
+11  1.1.1.1  12.709 ms
+=== TRACEROUTE TO GGC (142.251.80.229) ===
+traceroute to 142.251.80.229 (142.251.80.229), 12 hops max, 40 byte packets
+ 1  192.168.130.1  3.059 ms
+ 2  153.153.227.240  4.085 ms
+ 3  153.153.227.125  5.333 ms
+ 4  153.146.171.77  6.706 ms
+ 5  122.1.245.213  11.716 ms
+ 6  122.1.245.126  7.603 ms
+ 7  211.129.52.86  7.918 ms
+ 8  192.178.121.137  8.392 ms
+ 9  142.251.61.133  9.313 ms
+10  142.251.80.229  10.433 ms
+=== HOP REVERSE DNS ===
+  192.168.130.1 -> unifi.localdomain. 
+  153.153.227.240 -> (no PTR)
+  153.153.227.125 -> (no PTR)
+  153.146.171.77 -> (no PTR)
+  122.1.245.213 -> (no PTR)
+  122.1.245.126 -> (no PTR)
+  211.129.52.86 -> (no PTR)
+  192.178.121.137 -> (no PTR)
+  142.251.61.133 -> (no PTR)
+  142.251.80.229 -> lcnrta-ao-in-f5.1e100.net. 

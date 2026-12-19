@@ -1,0 +1,111 @@
+{
+  "timestamp_utc": "2026-12-19T02:56:50.661396+00:00",
+  "window": "15m",
+  "netepochs": {
+    "total_lines": 68,
+    "realtime_lqm_changes": [
+      {
+        "ts_str": "2026-12-19 11:45:53",
+        "detail": "Realtime LQM changed: new-lqm 50 old-lqm 100 data-stalls 1.00 known-good 1 hot-spot 0 interface-type 3"
+      },
+      {
+        "ts_str": "2026-12-19 11:46:03",
+        "detail": "Realtime LQM changed: new-lqm 100 old-lqm 50 data-stalls 1.00 known-good 1 hot-spot 0 interface-type 3"
+      },
+      {
+        "ts_str": "2026-12-19 11:55:09",
+        "detail": "Realtime LQM changed: new-lqm 50 old-lqm 100 data-stalls 1.00 known-good 1 hot-spot 0 interface-type 3"
+      },
+      {
+        "ts_str": "2026-12-19 11:55:43",
+        "detail": "Realtime LQM changed: new-lqm 100 old-lqm 50 data-stalls 1.00 known-good 1 hot-spot 0 interface-type 3"
+      }
+    ],
+    "loaded_lqm_filters": [
+      "2026-12-19 11:45:53 Loaded LQM filters on iftype 3: rssiEMA: -41.59, snrEMA: 34.00, txRateEMA: 1195.53, rxRateEMA: 1200.00, limUL: 0, limDL: 0, stallMetric: 265075.36, oldLqm: 100, newLqm: 50, loadedLqm: 100, state: 1, r",
+      "2026-12-19 11:46:03 Loaded LQM filters on iftype 3: rssiEMA: -41.40, snrEMA: 34.50, txRateEMA: 1198.88, rxRateEMA: 1200.00, limUL: 0, limDL: 0, stallMetric: 265075.36, oldLqm: 50, newLqm: 100, loadedLqm: 100, state: 0, r",
+      "2026-12-19 11:55:09 Loaded LQM filters on iftype 3: rssiEMA: -45.82, snrEMA: 34.49, txRateEMA: 552.85, rxRateEMA: 1200.00, limUL: 0, limDL: 0, stallMetric: 265075.36, oldLqm: 100, newLqm: 50, loadedLqm: 100, state: 1, re",
+      "2026-12-19 11:55:43 Loaded LQM filters on iftype 3: rssiEMA: -45.04, snrEMA: 32.45, txRateEMA: 290.17, rxRateEMA: 1200.00, limUL: 0, limDL: 0, stallMetric: 265075.36, oldLqm: 50, newLqm: 100, loadedLqm: 100, state: 0, re"
+    ],
+    "nwpath_events": [
+      "2026-12-19 11:45:54 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-19 11:45:54 primary interface change to en0, type 3",
+      "2026-12-19 11:45:54 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-19 11:45:54 RAT changed: radio-technology 802.11ax interface-type 3",
+      "2026-12-19 11:45:54 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+      "2026-12-19 11:46:04 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-19 11:46:04 primary interface change to en0, type 3",
+      "2026-12-19 11:46:04 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-19 11:46:04 RAT changed: radio-technology 802.11ax interface-type 3",
+      "2026-12-19 11:46:04 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+      "2026-12-19 11:55:09 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-19 11:55:09 primary interface change to en0, type 3",
+      "2026-12-19 11:55:09 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-19 11:55:09 RAT changed: radio-technology 802.11ax interface-type 3",
+      "2026-12-19 11:55:09 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+      "2026-12-19 11:55:43 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-19 11:55:43 primary interface change to en0, type 3",
+      "2026-12-19 11:55:43 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-19 11:55:43 RAT changed: radio-technology 802.11ax interface-type 3",
+      "2026-12-19 11:55:43 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)"
+    ],
+    "errors": [
+      "2026-12-19 11:45:53 Failed to post Wi-Fi loaded LQM event",
+      "2026-12-19 11:46:03 Failed to post Wi-Fi loaded LQM event",
+      "2026-12-19 11:54:13 Failed to post LIM kernel metric",
+      "2026-12-19 11:55:09 Failed to post Wi-Fi loaded LQM event",
+      "2026-12-19 11:55:43 Failed to post Wi-Fi loaded LQM event"
+    ]
+  },
+  "network_connection": {
+    "total_lines": 33558,
+    "transport_mentions": {
+      "quic": 58,
+      "tcp": 3003
+    },
+    "top_events": {
+      "path:start": 3084,
+      "path:satisfied": 3082,
+      "flow:changed_viability": 3001,
+      "flow:start_connect": 2045,
+      "flow:child_finish_connect": 2002,
+      "flow:start_child": 1022,
+      "resolver:start_dns": 1019,
+      "resolver:receive_dns": 1018,
+      "flow:receive_nexus": 1018,
+      "flow:start_nexus": 1016,
+      "flow:finish_transport": 1012,
+      "flow:finish_connect": 999
+    },
+    "notable_event_counts": {
+      "path:unsatisfied": 2,
+      "resolver:children_stall": 32
+    },
+    "notable_samples": [
+      "2026-12-19 11:56:04.398 Df networkQuality[5505:23599] [com.apple.network:connection] [C331.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:04.442 Df networkQuality[5505:23596] [com.apple.network:connection] [C332.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:04.613 Df networkQuality[5505:2358f] [com.apple.network:connection] [C334.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:04.740 Df networkQuality[5505:23596] [com.apple.network:connection] [C335.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:04.828 Df networkQuality[5505:23597] [com.apple.network:connection] [C337.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:04.899 Df networkQuality[5505:2359b] [com.apple.network:connection] [C338.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:05.080 Df networkQuality[5505:2358f] [com.apple.network:connection] [C340.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:05.545 Df networkQuality[5505:2359b] [com.apple.network:connection] [C342.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:06.308 Df networkQuality[5505:2359a] [com.apple.network:connection] [C349.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:06.865 Df networkQuality[5505:2359b] [com.apple.network:connection] [C355.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:07.413 Df networkQuality[5505:23590] [com.apple.network:connection] [C359.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:07.449 Df networkQuality[5505:2359a] [com.apple.network:connection] [C360.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:07.621 Df networkQuality[5505:23597] [com.apple.network:connection] [C362.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:07.784 Df networkQuality[5505:23597] [com.apple.network:connection] [C364.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:07.873 Df networkQuality[5505:23590] [com.apple.network:connection] [C366.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:07.910 Df networkQuality[5505:2359b] [com.apple.network:connection] [C367.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:07.954 Df networkQuality[5505:23590] [com.apple.network:connection] [C368.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:08.036 Df networkQuality[5505:23590] [com.apple.network:connection] [C369.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:11.186 Df networkQuality[5505:2358f] [com.apple.network:connection] [C394.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-19 11:56:11.700 Df networkQuality[5505:23591] [com.apple.network:connection] [C399.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g"
+    ]
+  },
+  "system_configuration": {
+    "total_lines": 0,
+    "samples": []
+  }
+}

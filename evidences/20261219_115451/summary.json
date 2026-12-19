@@ -1,0 +1,902 @@
+{
+  "generated_utc": "2026-12-19T03:03:13.434792+00:00",
+  "out_dir": "/Users/dikshie/VIRTUAL/office_wifi/evidences/20261219_115451",
+  "wifi_baseline": {
+    "timestamp_local": "2026-12-19 11:54:51 +0900",
+    "macos": "27.3 (26C62)",
+    "gateway": "192.168.130.1",
+    "client_ipv4": "192.168.130.27",
+    "phy_mode": "802.11ax",
+    "channel": "40 (5GHz, 80MHz)",
+    "signal_noise": "-47 dBm / -89 dBm",
+    "tx_rate": "1200",
+    "ipv6_state": "No IPv6"
+  },
+  "mtu_mape": {
+    "ggc_host": "rr5---sn-ajogu5-5v.googlevideo.com",
+    "ggc_v4": "142.251.80.229",
+    "public_ip": "153.134.219.38",
+    "public_ptr": "p12459038-ipxg45201marunouchi.tokyo.ocn.ne.jp.",
+    "enforced_mtu": 1420,
+    "mtu_1420_pass": true
+  },
+  "multihop": {
+    "timestamp_utc": "2026-12-19T02:55:05.284613+00:00",
+    "targets": [
+      {
+        "hop": "hop1_gw_wifi",
+        "ip": "192.168.130.1"
+      },
+      {
+        "hop": "hop2_isp",
+        "ip": "153.153.227.240"
+      },
+      {
+        "hop": "hop5_isp_core",
+        "ip": "122.1.245.213"
+      },
+      {
+        "hop": "ggc_youtube",
+        "ip": "142.251.80.229"
+      },
+      {
+        "hop": "cloudflare",
+        "ip": "1.1.1.1"
+      }
+    ],
+    "phases": {
+      "idle": {
+        "started_utc": "2026-12-19T02:55:05.284727+00:00",
+        "count": 100,
+        "interval_s": 0.2,
+        "download": null,
+        "hops": [
+          {
+            "hop": "hop1_gw_wifi",
+            "ip": "192.168.130.1",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 1.79,
+            "p50_ms": 2.59,
+            "p95_ms": 4.38,
+            "p99_ms": 10.45,
+            "max_ms": 10.45
+          },
+          {
+            "hop": "hop2_isp",
+            "ip": "153.153.227.240",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 3.55,
+            "p50_ms": 4.59,
+            "p95_ms": 6.13,
+            "p99_ms": 13.45,
+            "max_ms": 13.45
+          },
+          {
+            "hop": "hop5_isp_core",
+            "ip": "122.1.245.213",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 4.74,
+            "p50_ms": 6.14,
+            "p95_ms": 7.25,
+            "p99_ms": 14.44,
+            "max_ms": 14.44
+          },
+          {
+            "hop": "ggc_youtube",
+            "ip": "142.251.80.229",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 5.09,
+            "p50_ms": 6.37,
+            "p95_ms": 9.3,
+            "p99_ms": 26.56,
+            "max_ms": 26.56
+          },
+          {
+            "hop": "cloudflare",
+            "ip": "1.1.1.1",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 5.71,
+            "p50_ms": 6.96,
+            "p95_ms": 8.78,
+            "p99_ms": 30.5,
+            "max_ms": 30.5
+          }
+        ]
+      },
+      "loaded": {
+        "started_utc": "2026-12-19T02:55:25.425700+00:00",
+        "count": 100,
+        "interval_s": 0.2,
+        "download": {
+          "proto": "h3",
+          "size_mb_requested": 10,
+          "exit_code": 0,
+          "http_code": "206",
+          "bytes_rx": 10485760,
+          "speed_mbps": 188.83,
+          "time_s": 0.444,
+          "ttfb_s": 0.092,
+          "stderr": ""
+        },
+        "hops": [
+          {
+            "hop": "hop1_gw_wifi",
+            "ip": "192.168.130.1",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 1.64,
+            "p50_ms": 2.64,
+            "p95_ms": 3.94,
+            "p99_ms": 5.49,
+            "max_ms": 5.49
+          },
+          {
+            "hop": "hop2_isp",
+            "ip": "153.153.227.240",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 3.42,
+            "p50_ms": 4.7,
+            "p95_ms": 5.67,
+            "p99_ms": 6.81,
+            "max_ms": 6.81
+          },
+          {
+            "hop": "hop5_isp_core",
+            "ip": "122.1.245.213",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 4.67,
+            "p50_ms": 6.06,
+            "p95_ms": 7.38,
+            "p99_ms": 9.03,
+            "max_ms": 9.03
+          },
+          {
+            "hop": "ggc_youtube",
+            "ip": "142.251.80.229",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 5.31,
+            "p50_ms": 6.47,
+            "p95_ms": 7.39,
+            "p99_ms": 18.08,
+            "max_ms": 18.08
+          },
+          {
+            "hop": "cloudflare",
+            "ip": "1.1.1.1",
+            "tx": 100,
+            "rx": 100,
+            "loss_pct": 0.0,
+            "ooo": 0,
+            "dups": 0,
+            "max_consec_loss": 0,
+            "min_ms": 5.82,
+            "p50_ms": 6.81,
+            "p95_ms": 8.58,
+            "p99_ms": 21.4,
+            "max_ms": 21.4
+          }
+        ]
+      }
+    }
+  },
+  "nq_parallel": {
+    "dl_mbps": 147.25,
+    "ul_mbps": 223.32,
+    "base_rtt_ms": 16.03,
+    "rpm": 71.2,
+    "rpm_ms": 843.1,
+    "dl_rpm": null,
+    "dl_rpm_ms": null,
+    "ul_rpm": null,
+    "ul_rpm_ms": null,
+    "endpoint": "jptyo5-edge-fx-009.aaplimg.com"
+  },
+  "nq_sequential": {
+    "dl_mbps": 284.01,
+    "ul_mbps": 286.64,
+    "base_rtt_ms": 23.64,
+    "rpm": null,
+    "rpm_ms": null,
+    "dl_rpm": 1473.8,
+    "dl_rpm_ms": 40.7,
+    "ul_rpm": 140.6,
+    "ul_rpm_ms": 426.8,
+    "endpoint": "jptyo5-edge-fx-009.aaplimg.com"
+  },
+  "h2_vs_h3": [
+    {
+      "target": "google_dl",
+      "proto": "h2",
+      "run": "1",
+      "http_code": "206",
+      "speed_mbps": 71.03,
+      "ttfb_ms": 580.0,
+      "total_s": 1.18
+    },
+    {
+      "target": "google_dl",
+      "proto": "h3",
+      "run": "1",
+      "http_code": "206",
+      "speed_mbps": 63.68,
+      "ttfb_ms": 513.6,
+      "total_s": 1.32
+    },
+    {
+      "target": "cloudflare",
+      "proto": "h2",
+      "run": "1",
+      "http_code": "200",
+      "speed_mbps": 190.13,
+      "ttfb_ms": 92.5,
+      "total_s": 0.44
+    },
+    {
+      "target": "google_dl",
+      "proto": "h2",
+      "run": "2",
+      "http_code": "206",
+      "speed_mbps": 201.65,
+      "ttfb_ms": 92.1,
+      "total_s": 0.42
+    },
+    {
+      "target": "google_dl",
+      "proto": "h3",
+      "run": "2",
+      "http_code": "206",
+      "speed_mbps": 189.75,
+      "ttfb_ms": 70.2,
+      "total_s": 0.44
+    },
+    {
+      "target": "cloudflare",
+      "proto": "h2",
+      "run": "2",
+      "http_code": "200",
+      "speed_mbps": 216.96,
+      "ttfb_ms": 66.6,
+      "total_s": 0.39
+    }
+  ],
+  "stall_correlation": {
+    "timestamp_utc": "2026-12-19T02:56:48.460318+00:00",
+    "window": "30m",
+    "wifi_lqm_summary": {
+      "samples": 358,
+      "total_tx_fail": 0,
+      "median_rssi_dbm": -43,
+      "max_tx_mbps": 1201.0
+    },
+    "tcp_summary": {
+      "samples": 360,
+      "anomalous_samples": 40,
+      "max_rx_ooo_pct": 54.81,
+      "max_problem_ratio": 0.0,
+      "data_stall_events": 0
+    },
+    "data_stalls": [],
+    "correlated_tcp_anomalies": [
+      {
+        "ts_str": "2026-12-19 11:33:56",
+        "rx_bytes": 195641,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 1368,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:33:54",
+          "rssi_dbm": -43,
+          "noise_dbm": -89,
+          "snr": 33,
+          "cca_pct": 52.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 472,
+          "beacon_recv": 49,
+          "beacon_sched": 50,
+          "delta_s": 2.07
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:34:01",
+        "rx_bytes": 212913,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 1368,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:33:59",
+          "rssi_dbm": -43,
+          "noise_dbm": -89,
+          "snr": 35,
+          "cca_pct": 16.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 353,
+          "beacon_recv": 75,
+          "beacon_sched": 75,
+          "delta_s": 2.06
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:49:46",
+        "rx_bytes": 101266,
+        "rx_ooo_bytes": 1217,
+        "rx_ooo_pct": 1.2,
+        "retx": 589,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:49:47",
+          "rssi_dbm": -43,
+          "noise_dbm": -89,
+          "snr": 34,
+          "cca_pct": 14.0,
+          "tx_mbps": 286.8,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 200,
+          "beacon_recv": 49,
+          "beacon_sched": 49,
+          "delta_s": 0.81
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:49:51",
+        "rx_bytes": 101325,
+        "rx_ooo_bytes": 1217,
+        "rx_ooo_pct": 1.2,
+        "retx": 589,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:49:52",
+          "rssi_dbm": -43,
+          "noise_dbm": -89,
+          "snr": 34,
+          "cca_pct": 5.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 13,
+          "beacon_recv": 70,
+          "beacon_sched": 71,
+          "delta_s": 0.88
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:49:56",
+        "rx_bytes": 96282,
+        "rx_ooo_bytes": 1217,
+        "rx_ooo_pct": 1.26,
+        "retx": 589,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:49:57",
+          "rssi_dbm": -44,
+          "noise_dbm": -89,
+          "snr": 34,
+          "cca_pct": 15.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 4,
+          "beacon_recv": 48,
+          "beacon_sched": 49,
+          "delta_s": 0.85
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:50:01",
+        "rx_bytes": 90055,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 589,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:50:02",
+          "rssi_dbm": -43,
+          "noise_dbm": -89,
+          "snr": 34,
+          "cca_pct": 6.0,
+          "tx_mbps": 286.8,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 11,
+          "beacon_recv": 49,
+          "beacon_sched": 49,
+          "delta_s": 0.91
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:50:06",
+        "rx_bytes": 90055,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 589,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:50:07",
+          "rssi_dbm": -43,
+          "noise_dbm": -89,
+          "snr": 35,
+          "cca_pct": 5.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 14,
+          "beacon_recv": 72,
+          "beacon_sched": 72,
+          "delta_s": 0.85
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:50:11",
+        "rx_bytes": 90055,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 589,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:50:12",
+          "rssi_dbm": -44,
+          "noise_dbm": -89,
+          "snr": 34,
+          "cca_pct": 6.0,
+          "tx_mbps": 1201.0,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 9,
+          "beacon_recv": 48,
+          "beacon_sched": 49,
+          "delta_s": 0.9
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:55:46",
+        "rx_bytes": 8875134,
+        "rx_ooo_bytes": 0,
+        "rx_ooo_pct": 0.0,
+        "retx": 12312,
+        "unacked": 6,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:55:48",
+          "rssi_dbm": -45,
+          "noise_dbm": -89,
+          "snr": 33,
+          "cca_pct": 31.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 23367,
+          "beacon_recv": 43,
+          "beacon_sched": 46,
+          "delta_s": 2.01
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:55:51",
+        "rx_bytes": 123854586,
+        "rx_ooo_bytes": 14311061,
+        "rx_ooo_pct": 11.55,
+        "retx": 45144,
+        "unacked": 21,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:55:53",
+          "rssi_dbm": -45,
+          "noise_dbm": -89,
+          "snr": 32,
+          "cca_pct": 64.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 53150,
+          "beacon_recv": 48,
+          "beacon_sched": 49,
+          "delta_s": 2.02
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:55:56",
+        "rx_bytes": 204951420,
+        "rx_ooo_bytes": 20352018,
+        "rx_ooo_pct": 9.93,
+        "retx": 51984,
+        "unacked": 36,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:55:58",
+          "rssi_dbm": -45,
+          "noise_dbm": -89,
+          "snr": 31,
+          "cca_pct": 61.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 62441,
+          "beacon_recv": 49,
+          "beacon_sched": 49,
+          "delta_s": 2.03
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:56:01",
+        "rx_bytes": 262033267,
+        "rx_ooo_bytes": 24677490,
+        "rx_ooo_pct": 9.42,
+        "retx": 62928,
+        "unacked": 52,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:56:03",
+          "rssi_dbm": -45,
+          "noise_dbm": -89,
+          "snr": 33,
+          "cca_pct": 74.0,
+          "tx_mbps": 960.7,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 61592,
+          "beacon_recv": 47,
+          "beacon_sched": 50,
+          "delta_s": 2.05
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:56:06",
+        "rx_bytes": 350267409,
+        "rx_ooo_bytes": 59352075,
+        "rx_ooo_pct": 16.94,
+        "retx": 67196,
+        "unacked": 46,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:56:08",
+          "rssi_dbm": -45,
+          "noise_dbm": -89,
+          "snr": 32,
+          "cca_pct": 63.0,
+          "tx_mbps": 258.1,
+          "rx_mbps": 960.7,
+          "tx_fail": 0,
+          "tx_frames": 57233,
+          "beacon_recv": 44,
+          "beacon_sched": 49,
+          "delta_s": 2.07
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:56:11",
+        "rx_bytes": 466062963,
+        "rx_ooo_bytes": 103562055,
+        "rx_ooo_pct": 22.22,
+        "retx": 1295532,
+        "unacked": 57,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:56:13",
+          "rssi_dbm": -46,
+          "noise_dbm": -89,
+          "snr": 32,
+          "cca_pct": 67.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 43732,
+          "beacon_recv": 45,
+          "beacon_sched": 49,
+          "delta_s": 2.09
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:56:16",
+        "rx_bytes": 138096584,
+        "rx_ooo_bytes": 75689777,
+        "rx_ooo_pct": 54.81,
+        "retx": 5836,
+        "unacked": 7,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:56:18",
+          "rssi_dbm": -46,
+          "noise_dbm": -89,
+          "snr": 33,
+          "cca_pct": 66.0,
+          "tx_mbps": 960.7,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 15651,
+          "beacon_recv": 49,
+          "beacon_sched": 50,
+          "delta_s": 2.11
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:56:21",
+        "rx_bytes": 907807,
+        "rx_ooo_bytes": 52821,
+        "rx_ooo_pct": 5.82,
+        "retx": 40810,
+        "unacked": 17,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:56:23",
+          "rssi_dbm": -46,
+          "noise_dbm": -89,
+          "snr": 33,
+          "cca_pct": 48.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 63382,
+          "beacon_recv": 47,
+          "beacon_sched": 49,
+          "delta_s": 2.12
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:56:26",
+        "rx_bytes": 1356413,
+        "rx_ooo_bytes": 52821,
+        "rx_ooo_pct": 3.89,
+        "retx": 73642,
+        "unacked": 31,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:56:28",
+          "rssi_dbm": -45,
+          "noise_dbm": -89,
+          "snr": 31,
+          "cca_pct": 47.0,
+          "tx_mbps": 960.7,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 66147,
+          "beacon_recv": 46,
+          "beacon_sched": 49,
+          "delta_s": 2.13
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:56:31",
+        "rx_bytes": 1804387,
+        "rx_ooo_bytes": 50581,
+        "rx_ooo_pct": 2.8,
+        "retx": 3372431,
+        "unacked": 40,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:56:33",
+          "rssi_dbm": -45,
+          "noise_dbm": -89,
+          "snr": 33,
+          "cca_pct": 51.0,
+          "tx_mbps": 1080.9,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 63409,
+          "beacon_recv": 47,
+          "beacon_sched": 49,
+          "delta_s": 2.14
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:56:36",
+        "rx_bytes": 2053119,
+        "rx_ooo_bytes": 50581,
+        "rx_ooo_pct": 2.46,
+        "retx": 3375167,
+        "unacked": 35,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:56:38",
+          "rssi_dbm": -45,
+          "noise_dbm": -89,
+          "snr": 32,
+          "cca_pct": 49.0,
+          "tx_mbps": 960.7,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 66793,
+          "beacon_recv": 47,
+          "beacon_sched": 50,
+          "delta_s": 2.16
+        }
+      },
+      {
+        "ts_str": "2026-12-19 11:56:41",
+        "rx_bytes": 4489592,
+        "rx_ooo_bytes": 966968,
+        "rx_ooo_pct": 21.54,
+        "retx": 0,
+        "unacked": 0,
+        "problem_ratio": 0.0,
+        "nearest_wifi_lqm": {
+          "ts_str": "2026-12-19 11:56:43",
+          "rssi_dbm": -45,
+          "noise_dbm": -89,
+          "snr": 32,
+          "cca_pct": 31.0,
+          "tx_mbps": 286.8,
+          "rx_mbps": 1201.0,
+          "tx_fail": 0,
+          "tx_frames": 30480,
+          "beacon_recv": 47,
+          "beacon_sched": 49,
+          "delta_s": 2.17
+        }
+      }
+    ]
+  },
+  "netepochs_nw_sysconfig": {
+    "timestamp_utc": "2026-12-19T02:56:50.661396+00:00",
+    "window": "15m",
+    "netepochs": {
+      "total_lines": 68,
+      "realtime_lqm_changes": [
+        {
+          "ts_str": "2026-12-19 11:45:53",
+          "detail": "Realtime LQM changed: new-lqm 50 old-lqm 100 data-stalls 1.00 known-good 1 hot-spot 0 interface-type 3"
+        },
+        {
+          "ts_str": "2026-12-19 11:46:03",
+          "detail": "Realtime LQM changed: new-lqm 100 old-lqm 50 data-stalls 1.00 known-good 1 hot-spot 0 interface-type 3"
+        },
+        {
+          "ts_str": "2026-12-19 11:55:09",
+          "detail": "Realtime LQM changed: new-lqm 50 old-lqm 100 data-stalls 1.00 known-good 1 hot-spot 0 interface-type 3"
+        },
+        {
+          "ts_str": "2026-12-19 11:55:43",
+          "detail": "Realtime LQM changed: new-lqm 100 old-lqm 50 data-stalls 1.00 known-good 1 hot-spot 0 interface-type 3"
+        }
+      ],
+      "loaded_lqm_filters": [
+        "2026-12-19 11:45:53 Loaded LQM filters on iftype 3: rssiEMA: -41.59, snrEMA: 34.00, txRateEMA: 1195.53, rxRateEMA: 1200.00, limUL: 0, limDL: 0, stallMetric: 265075.36, oldLqm: 100, newLqm: 50, loadedLqm: 100, state: 1, r",
+        "2026-12-19 11:46:03 Loaded LQM filters on iftype 3: rssiEMA: -41.40, snrEMA: 34.50, txRateEMA: 1198.88, rxRateEMA: 1200.00, limUL: 0, limDL: 0, stallMetric: 265075.36, oldLqm: 50, newLqm: 100, loadedLqm: 100, state: 0, r",
+        "2026-12-19 11:55:09 Loaded LQM filters on iftype 3: rssiEMA: -45.82, snrEMA: 34.49, txRateEMA: 552.85, rxRateEMA: 1200.00, limUL: 0, limDL: 0, stallMetric: 265075.36, oldLqm: 100, newLqm: 50, loadedLqm: 100, state: 1, re",
+        "2026-12-19 11:55:43 Loaded LQM filters on iftype 3: rssiEMA: -45.04, snrEMA: 32.45, txRateEMA: 290.17, rxRateEMA: 1200.00, limUL: 0, limDL: 0, stallMetric: 265075.36, oldLqm: 50, newLqm: 100, loadedLqm: 100, state: 0, re"
+      ],
+      "nwpath_events": [
+        "2026-12-19 11:45:54 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+        "2026-12-19 11:45:54 primary interface change to en0, type 3",
+        "2026-12-19 11:45:54 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+        "2026-12-19 11:45:54 RAT changed: radio-technology 802.11ax interface-type 3",
+        "2026-12-19 11:45:54 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+        "2026-12-19 11:46:04 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+        "2026-12-19 11:46:04 primary interface change to en0, type 3",
+        "2026-12-19 11:46:04 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+        "2026-12-19 11:46:04 RAT changed: radio-technology 802.11ax interface-type 3",
+        "2026-12-19 11:46:04 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+        "2026-12-19 11:55:09 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+        "2026-12-19 11:55:09 primary interface change to en0, type 3",
+        "2026-12-19 11:55:09 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+        "2026-12-19 11:55:09 RAT changed: radio-technology 802.11ax interface-type 3",
+        "2026-12-19 11:55:09 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+        "2026-12-19 11:55:43 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+        "2026-12-19 11:55:43 primary interface change to en0, type 3",
+        "2026-12-19 11:55:43 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+        "2026-12-19 11:55:43 RAT changed: radio-technology 802.11ax interface-type 3",
+        "2026-12-19 11:55:43 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)"
+      ],
+      "errors": [
+        "2026-12-19 11:45:53 Failed to post Wi-Fi loaded LQM event",
+        "2026-12-19 11:46:03 Failed to post Wi-Fi loaded LQM event",
+        "2026-12-19 11:54:13 Failed to post LIM kernel metric",
+        "2026-12-19 11:55:09 Failed to post Wi-Fi loaded LQM event",
+        "2026-12-19 11:55:43 Failed to post Wi-Fi loaded LQM event"
+      ]
+    },
+    "network_connection": {
+      "total_lines": 33558,
+      "transport_mentions": {
+        "quic": 58,
+        "tcp": 3003
+      },
+      "top_events": {
+        "path:start": 3084,
+        "path:satisfied": 3082,
+        "flow:changed_viability": 3001,
+        "flow:start_connect": 2045,
+        "flow:child_finish_connect": 2002,
+        "flow:start_child": 1022,
+        "resolver:start_dns": 1019,
+        "resolver:receive_dns": 1018,
+        "flow:receive_nexus": 1018,
+        "flow:start_nexus": 1016,
+        "flow:finish_transport": 1012,
+        "flow:finish_connect": 999
+      },
+      "notable_event_counts": {
+        "path:unsatisfied": 2,
+        "resolver:children_stall": 32
+      },
+      "notable_samples": [
+        "2026-12-19 11:56:04.398 Df networkQuality[5505:23599] [com.apple.network:connection] [C331.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:04.442 Df networkQuality[5505:23596] [com.apple.network:connection] [C332.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:04.613 Df networkQuality[5505:2358f] [com.apple.network:connection] [C334.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:04.740 Df networkQuality[5505:23596] [com.apple.network:connection] [C335.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:04.828 Df networkQuality[5505:23597] [com.apple.network:connection] [C337.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:04.899 Df networkQuality[5505:2359b] [com.apple.network:connection] [C338.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:05.080 Df networkQuality[5505:2358f] [com.apple.network:connection] [C340.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:05.545 Df networkQuality[5505:2359b] [com.apple.network:connection] [C342.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:06.308 Df networkQuality[5505:2359a] [com.apple.network:connection] [C349.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:06.865 Df networkQuality[5505:2359b] [com.apple.network:connection] [C355.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:07.413 Df networkQuality[5505:23590] [com.apple.network:connection] [C359.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:07.449 Df networkQuality[5505:2359a] [com.apple.network:connection] [C360.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:07.621 Df networkQuality[5505:23597] [com.apple.network:connection] [C362.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:07.784 Df networkQuality[5505:23597] [com.apple.network:connection] [C364.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:07.873 Df networkQuality[5505:23590] [com.apple.network:connection] [C366.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:07.910 Df networkQuality[5505:2359b] [com.apple.network:connection] [C367.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:07.954 Df networkQuality[5505:23590] [com.apple.network:connection] [C368.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:08.036 Df networkQuality[5505:23590] [com.apple.network:connection] [C369.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:11.186 Df networkQuality[5505:2358f] [com.apple.network:connection] [C394.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+        "2026-12-19 11:56:11.700 Df networkQuality[5505:23591] [com.apple.network:connection] [C399.1 Hostname#fb4f95c5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g"
+      ]
+    },
+    "system_configuration": {
+      "total_lines": 0,
+      "samples": []
+    }
+  },
+  "charts": [
+    "charts/multihop_rtt_loss.png",
+    "charts/bufferbloat_rpm.png",
+    "charts/tcp_ooo_vs_wifi.png"
+  ]
+}
