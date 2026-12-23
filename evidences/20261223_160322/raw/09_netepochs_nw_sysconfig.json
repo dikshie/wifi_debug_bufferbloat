@@ -1,0 +1,122 @@
+{
+  "timestamp_utc": "2026-12-23T07:05:24.910276+00:00",
+  "window": "15m",
+  "netepochs": {
+    "total_lines": 128,
+    "realtime_lqm_changes": [
+      {
+        "ts_str": "2026-12-23 16:00:01",
+        "detail": "Realtime LQM changed: new-lqm -1 old-lqm 100 data-stalls 0.00 known-good 1 hot-spot 0 interface-type 3"
+      },
+      {
+        "ts_str": "2026-12-23 16:00:01",
+        "detail": "Realtime LQM changed: new-lqm 100 old-lqm -1 data-stalls 0.00 known-good 1 hot-spot 0 interface-type 3"
+      },
+      {
+        "ts_str": "2026-12-23 16:02:12",
+        "detail": "Realtime LQM changed: new-lqm 100 old-lqm -1 data-stalls 0.00 known-good 1 hot-spot 0 interface-type 3"
+      },
+      {
+        "ts_str": "2026-12-23 16:03:47",
+        "detail": "Realtime LQM changed: new-lqm 50 old-lqm 100 data-stalls 0.00 known-good 1 hot-spot 0 interface-type 3"
+      },
+      {
+        "ts_str": "2026-12-23 16:04:22",
+        "detail": "Realtime LQM changed: new-lqm 100 old-lqm 50 data-stalls 0.00 known-good 1 hot-spot 0 interface-type 3"
+      }
+    ],
+    "loaded_lqm_filters": [
+      "2026-12-23 15:58:59 Loaded LQM filters on iftype 3: rssiEMA: -45.53, snrEMA: 15.15, txRateEMA: 468.36, rxRateEMA: 470.32, limUL: 0, limDL: 0, stallMetric: 291582.90, oldLqm: 100, newLqm: 100, loadedLqm: 100, state: 0, re",
+      "2026-12-23 16:00:01 Loaded LQM filters on iftype 3: rssiEMA: -44.92, snrEMA: 16.85, txRateEMA: 598.73, rxRateEMA: 598.78, limUL: 0, limDL: 0, stallMetric: 291582.90, oldLqm: 100, newLqm: -1, loadedLqm: -1, state: 0, rest",
+      "2026-12-23 16:00:01 Loaded LQM filters on iftype 3: rssiEMA: -44.92, snrEMA: 16.85, txRateEMA: 598.73, rxRateEMA: 598.78, limUL: 0, limDL: 0, stallMetric: 291582.90, oldLqm: -1, newLqm: 100, loadedLqm: 100, state: 0, res",
+      "2026-12-23 16:02:12 Loaded LQM filters on iftype 3: rssiEMA: -43.36, snrEMA: 8.11, txRateEMA: 276.32, rxRateEMA: 290.61, limUL: 0, limDL: 0, stallMetric: 291582.90, oldLqm: 100, newLqm: 100, loadedLqm: 100, state: 0, res",
+      "2026-12-23 16:02:12 Loaded LQM filters on iftype 3: rssiEMA: -43.36, snrEMA: 8.11, txRateEMA: 276.32, rxRateEMA: 290.61, limUL: 0, limDL: 0, stallMetric: 291582.90, oldLqm: 100, newLqm: 100, loadedLqm: 100, state: 0, res",
+      "2026-12-23 16:02:12 Loaded LQM filters on iftype 3: rssiEMA: -43.36, snrEMA: 8.11, txRateEMA: 276.32, rxRateEMA: 290.61, limUL: 0, limDL: 0, stallMetric: 291582.90, oldLqm: -1, newLqm: 100, loadedLqm: 100, state: 0, rest",
+      "2026-12-23 16:03:47 Loaded LQM filters on iftype 3: rssiEMA: -42.93, snrEMA: 33.62, txRateEMA: 512.68, rxRateEMA: 1184.95, limUL: 0, limDL: 0, stallMetric: 291582.90, oldLqm: 100, newLqm: 50, loadedLqm: 100, state: 1, re",
+      "2026-12-23 16:04:22 Loaded LQM filters on iftype 3: rssiEMA: -44.19, snrEMA: 34.43, txRateEMA: 344.90, rxRateEMA: 1169.88, limUL: 0, limDL: 0, stallMetric: 291582.90, oldLqm: 50, newLqm: 100, loadedLqm: 100, state: 0, re"
+    ],
+    "nwpath_events": [
+      "2026-12-23 16:02:12 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-23 16:02:12 RAT changed: radio-technology 802.11ax interface-type 3",
+      "2026-12-23 16:02:12 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+      "2026-12-23 16:02:12 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-23 16:02:12 primary interface change to en0, type 3",
+      "2026-12-23 16:02:35 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-23 16:02:35 RAT changed: radio-technology 802.11ax interface-type 3",
+      "2026-12-23 16:02:35 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+      "2026-12-23 16:02:35 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-23 16:02:35 primary interface change to en0, type 3",
+      "2026-12-23 16:03:47 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-23 16:03:47 RAT changed: radio-technology 802.11ax interface-type 3",
+      "2026-12-23 16:03:47 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+      "2026-12-23 16:03:47 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-23 16:03:47 primary interface change to en0, type 3",
+      "2026-12-23 16:04:22 NWPath: kNetworkWiFi  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-23 16:04:22 RAT changed: radio-technology 802.11ax interface-type 3",
+      "2026-12-23 16:04:22 _primaryKeyChange new (<private>,en0) on 3, noroam,  old (<private>,en0)",
+      "2026-12-23 16:04:22 NWPath: kNetworkPrimary  NWPathStatusSatisfied   interfaceName en0 index 11",
+      "2026-12-23 16:04:22 primary interface change to en0, type 3"
+    ],
+    "errors": [
+      "2026-12-23 15:58:59 Failed to post Wi-Fi loaded LQM event",
+      "2026-12-23 16:00:01 Failed to post Wi-Fi loaded LQM event",
+      "2026-12-23 16:02:12 Failed to post Wi-Fi loaded LQM event",
+      "2026-12-23 16:02:12 Failed to post Wi-Fi loaded LQM event",
+      "2026-12-23 16:03:47 Failed to post Wi-Fi loaded LQM event",
+      "2026-12-23 16:04:22 Failed to post Wi-Fi loaded LQM event"
+    ]
+  },
+  "network_connection": {
+    "total_lines": 43180,
+    "transport_mentions": {
+      "quic": 110,
+      "tcp": 3820
+    },
+    "top_events": {
+      "path:start": 3915,
+      "path:satisfied": 3913,
+      "flow:changed_viability": 3838,
+      "flow:start_connect": 2601,
+      "flow:child_finish_connect": 2558,
+      "flow:receive_nexus": 1306,
+      "flow:finish_transport": 1296,
+      "flow:start_child": 1293,
+      "flow:start_nexus": 1291,
+      "resolver:start_dns": 1289,
+      "resolver:receive_dns": 1289,
+      "flow:finish_connect": 1280
+    },
+    "notable_event_counts": {
+      "path:unsatisfied": 2,
+      "resolver:children_stall": 2
+    },
+    "notable_samples": [
+      "2026-12-23 15:58:58.833 Df cloudd[674:41f13] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C231] reporting state failed error Operation timed out",
+      "2026-12-23 15:58:58.833 Df WhatsApp[1066:42235] [com.apple.network:connection] [C261.1.1.1 IPv4#6b812a58:443 failed channel-flow (satisfied (Path is satisfied), viable, interface: en0[802.11], ipv4, dns, uses wifi, LQM: ",
+      "2026-12-23 15:58:58.833 Df WhatsApp[1066:42235] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C261] reporting state failed error Operation timed out",
+      "2026-12-23 15:58:58.834 Df cloudd[674:41f13] [com.apple.network:connection] [C234.1.2.1 IPv4#08a2cc2d:443 failed channel-flow (satisfied (Path is satisfied), viable, interface: en0[802.11], ipv4, dns, uses wifi, LQM: goo",
+      "2026-12-23 15:58:58.834 Df cloudd[674:41f13] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C234] reporting state failed error Operation timed out",
+      "2026-12-23 15:58:58.834 Df WhatsApp[1066:42235] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C261] reporting state cancelled error Operation timed out",
+      "2026-12-23 15:58:58.837 Df cloudd[674:41f13] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C231] reporting state cancelled error Operation timed out",
+      "2026-12-23 15:58:58.840 Df cloudd[674:41f13] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C234] reporting state cancelled error Operation timed out",
+      "2026-12-23 15:58:58.855 Df weatherd[1053:4255e] [com.apple.network:connection] [C16.1.1.1.1.3 17.253.70.61:443 failed channel-flow (satisfied (Path is satisfied), viable, interface: en0[802.11], ipv4, dns, uses wifi, LQM",
+      "2026-12-23 15:58:58.855 Df weatherd[1053:4255e] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C16] reporting state failed error Operation timed out",
+      "2026-12-23 15:58:58.857 Df weatherd[1053:4255e] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C16] reporting state cancelled error Operation timed out",
+      "2026-12-23 15:58:58.910 Df WeatherWidget[920:2f0ae] [com.apple.network:connection] [C30.1.1.1.1.3 17.253.70.61:443 failed channel-flow (satisfied (Path is satisfied), viable, interface: en0[802.11], ipv4, dns, uses wifi,",
+      "2026-12-23 15:58:58.910 Df WeatherWidget[920:2f0ae] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C30] reporting state failed error Operation timed out",
+      "2026-12-23 15:58:58.911 Df WeatherWidget[920:2f0ae] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C30] reporting state cancelled error Operation timed out",
+      "2026-12-23 15:58:58.957 Df WeatherWidget[920:4286d] [com.apple.network:connection] [C32.1.1.1.1.1 2403:300:a0e:2000::161.443 waiting path (unsatisfied (No network route), ipv4, dns)] event: path:unsatisfied @0.002s, uuid",
+      "2026-12-23 15:58:58.957 Df WeatherWidget[920:4286d] [com.apple.network:connection] [C32.1.1.1.1.1 2403:300:a0e:2000::161.443 failed path (unsatisfied (No network route), ipv4, dns)] event: null:null @0.002s",
+      "2026-12-23 15:58:58.957 Df WeatherWidget[920:4286d] [com.apple.network:connection] [C32.1.1.1.1.2 2403:300:a0e:2000::251.443 waiting path (unsatisfied (No network route), ipv4, dns)] event: path:unsatisfied @0.002s, uuid",
+      "2026-12-23 15:58:58.957 Df WeatherWidget[920:4286d] [com.apple.network:connection] [C32.1.1.1.1.2 2403:300:a0e:2000::251.443 failed path (unsatisfied (No network route), ipv4, dns)] event: null:null @0.002s",
+      "2026-12-23 16:04:31.719 Df networkQuality[5235:438ee] [com.apple.network:connection] [C283.1 Hostname#62a43e62:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: g",
+      "2026-12-23 16:04:39.617 Df networkQuality[5237:439e8] [com.apple.network:connection] [C77.1 Hostname#b8dc4aca:443 in_progress resolver (satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: go"
+    ]
+  },
+  "system_configuration": {
+    "total_lines": 1,
+    "samples": [
+      "2026-12-23 16:02:12.038 Df configd[393:42fc7] [com.apple.SystemConfiguration:KernelEventMonitor] Process interface link status active: awdl0"
+    ]
+  }
+}
